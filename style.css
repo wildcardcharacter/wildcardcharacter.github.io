@@ -225,3 +225,39 @@ a.project-card{color:var(--ink);cursor:pointer}
 a.project-card:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .project-card .card-arrow{width:29px;height:29px;display:grid;place-items:center;border:1px solid #20231e;color:#20231e;font-size:16px;transition:background .2s,color .2s}
 .project-card:hover .card-arrow{background:var(--lime);color:#20231e}
+
+
+/* Saisonale Akzente: zum Entfernen holiday-theme am html-Element abnehmen. */
+html.holiday-theme {
+  --holiday-green: #24543b;
+  --holiday-green-dark: #193d2b;
+  --holiday-red: #b43b32;
+}
+html.holiday-theme .ticker { background: var(--holiday-green); color: #fff; border-color: var(--holiday-green-dark); }
+html.holiday-theme .ticker-track b { color: #f4d98a; }
+html.holiday-theme .contact-section { background: var(--holiday-green-dark); }
+html.holiday-theme .contact-section .section-kicker { color: #e2ecdf; }
+html.holiday-theme .contact-section .section-kicker > span:first-child { color: #f4d98a; }
+html.holiday-theme .contact-section .kicker-line { background: #75947d; }
+html.holiday-theme .contact-overline { color: #e2ecdf; }
+html.holiday-theme .contact-overline span,
+html.holiday-theme .contact-inner h2 em { color: #f4d98a; }
+html.holiday-theme .contact-copy > p:last-child { color: #e2ecdf; }
+html.holiday-theme .contact-footnote { border-color: #75947d; color: #e2ecdf; }
+html.holiday-theme .eyebrow-dot,
+html.holiday-theme .status-pill i { background: var(--holiday-green); }
+html.holiday-theme .section-kicker > span:first-child { color: var(--holiday-green); }
+html.holiday-theme .roadmap-note b { color: var(--holiday-green); }
+html.holiday-theme .sticker-bottom { background: var(--holiday-green); }
+html.holiday-theme .art-cross { color: var(--holiday-green); }
+html.holiday-theme .cross-two { color: var(--holiday-red); }
+html[data-theme="dark"].holiday-theme .ticker { background: #244b35; color: #f0f2e9; border-color: #101f17; }
+html[data-theme="dark"].holiday-theme .ticker-track b { color: #f4d98a; }
+html[data-theme="dark"].holiday-theme .contact-section { background: #193d2b; color: #f5f1e7; }
+html[data-theme="dark"].holiday-theme .contact-section p { color: #e2ecdf; }
+html[data-theme="dark"].holiday-theme .contact-section .section-kicker { color: #e2ecdf; }
+html[data-theme="dark"].holiday-theme .section-kicker > span:first-child { color: #9fc5a6; }
+html[data-theme="dark"].holiday-theme .roadmap-note b { color: #9fc5a6; }
+@media (prefers-reduced-motion: reduce) {
+  html.holiday-theme .ticker-track { animation: none; }
+}
