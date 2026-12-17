@@ -261,3 +261,19 @@ html[data-theme="dark"].holiday-theme .roadmap-note b { color: #9fc5a6; }
 @media (prefers-reduced-motion: reduce) {
   html.holiday-theme .ticker-track { animation: none; }
 }
+
+/* Dezente, interaktive Schneeflocken liegen als rein dekorative Ebene darüber. */
+.holiday-snow-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ticker-track .holiday-tree {
+  display: inline-block;
+  font-size: 18px;
+  line-height: 1;
+  pointer-events: none;
+}
